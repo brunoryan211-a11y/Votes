@@ -1,0 +1,6 @@
+{
+  "name": "Votação para Representante",
+  "description": "Sistema completo e seguro de votação online com salvamento em banco de dados e painel do administrador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
